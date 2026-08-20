@@ -1,0 +1,15 @@
+services:
+  web:
+    image: nginx
+    ports:
+      - "8084:80"
+
+  app:
+    image: alpine 
+    environment:
+      MY_NAME: Kulsum
+    
+
+   
+   
+
